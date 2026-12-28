@@ -1,6 +1,6 @@
 # Systems Leverage & Friction Analysis
 
-> **Disclaimer:** **This is not a production model, and it is not scientific.** It was created quickly as an experimental prototype to explore whether a real-world problem could be framed and turned into a new analytical solution. Please treat the calculations, thresholds, and outputs as conceptual exercises rather than validated science.
+> **Disclaimer:** **This is not a production model, and it is not scientific.** I am a self-taught uneducated piece of shit swine and I love making you all mad. But understand that it was created quickly as an experimental prototype to explore whether a real-world problem could be framed and turned into a new analytical solution. Please treat the calculations, thresholds, and outputs as conceptual exercises rather than validated science.
 
 ## Why I Built This (Background)
 
