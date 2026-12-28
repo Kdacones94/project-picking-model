@@ -2,6 +2,18 @@
 
 > **Disclaimer:** **This is not a production model, and it is not scientific.** I am a self-taught uneducated piece of shit swine and I love making you all mad. But understand that it was created quickly as an experimental prototype to explore whether a real-world problem could be framed and turned into a new analytical solution. Please treat the calculations, thresholds, and outputs as conceptual exercises rather than validated science.
 
+> [!WARNING]
+> **Sampled Data & The Pain of Operationalizing Inputs**
+>
+> The test data in this repo is **strictly sampled**—and if you're wondering how any of this gets measured consistently, *yeah, I know. I get it.*
+>
+> Turning messy, real-world concepts like effort, personal value, and network friction into clean, repeatable numbers is a total pain in the ass. Right now, scoring is manual and subjective. Operationalizing the data collection—building actual rubrics, standardized scales, and a reliable way to gather inputs without wild variance—is the next big hurdle (and easily the hardest part of this whole project).
+>
+> Until that pipeline exists, treat these numbers as **placeholder proof-of-concept data** to test the model's mechanics, not empirical truth.
+
+---
+
+
 ## Why I Built This (Background)
 
 I am someone who can never decide what to do. I have endless ideas and I constantly work on projects, though I have rarely shared them publicly. That changes now.
